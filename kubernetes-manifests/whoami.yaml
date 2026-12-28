@@ -36,8 +36,8 @@ spec:
           httpGet: {path: /health, port: 8080}
         resources:
           requests:
-            cpu: 100m
-            memory: 128Mi
+            cpu: 11m
+            memory: 16Mi
           limits:
             cpu: 200m
             memory: 256Mi
